@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+body{
+    @apply bg-darkgreen flex items-center text-white justify-center;
+}
+
+@theme{
+    --font-Borel: "Borel", sans-serif;
+    --font-EduNsw: 'Edu NSW ACT Hand Cursive', sans-serif;
+    --font-Macondo: "Macondo", sans-serif;
+    --font-Libertinus: "Libertinus Serif", sans-serif;
+    --font-DM: "DM Serif Text", sans-serif;
+    --color-midnight: #121063;
+    --color-tahiti: #3ab7bf;
+    --color-bermuda: #4ef7bf;
+    --color-darkgreen:#3a4e50;
+    
+}

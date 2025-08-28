@@ -1,0 +1,14 @@
+import React from 'react'
+
+import { Footer } from './Footer/Footer';
+
+export default function Layout({ children }) {
+  return (
+    <div className="min-h-screen flex flex-col">
+      <main className="flex-grow">
+        {children}
+      </main>
+      <Footer />
+    </div>
+  );
+}
